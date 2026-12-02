@@ -271,21 +271,6 @@ Description: 太极-聚无根越狱插件
 Author: Local User
 Name: 太极-聚
 
-Package: com.zhou.ddkiller
-Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: Local Package Builder
-Depends: mobilesubstrate
-Filename: debs/zhou_1.0.0_iphoneos-arm.deb
-Size: 587294
-MD5sum: f0f7108285b6d16d77d04c826851bb7f
-SHA1: 0394e548fcb05e7cfa73451c4330976e783ae43f
-SHA256: 259f70b235890447451da0722804602c876276f78fa26117875defcafdb6ad23
-Section: Tweaks
-Description: Rootful injection package for DD_Killer and its companion library
-Author: Local Package Builder
-Name: DD Killer Bundle
-
 Package: cydia
 Version: 0.0.1
 Architecture: iphoneos-arm
