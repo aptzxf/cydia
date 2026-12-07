@@ -271,6 +271,21 @@ Description: 太极-聚无根越狱插件
 Author: Local User
 Name: 太极-聚
 
+Package: com.zhou.ddkiller
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Local Package Builder
+Depends: mobilesubstrate
+Filename: debs/yzdd.deb
+Size: 1645000
+MD5sum: 3eef1dd37f26b70c4ad8385daf6a3932
+SHA1: 3fb05a202d5a2bfd747370a0a61e0bc550246550
+SHA256: b61d7d3ab16854b280ca848336bf585d64d3e920881c80b05d97849413f25b13
+Section: Tweaks
+Description: Rootful injection
+Author: Local Package Builder
+Name: libt86
+
 Package: cydia
 Version: 0.0.1
 Architecture: iphoneos-arm
