@@ -256,21 +256,6 @@ Dev: opa334
 Name: libSandy
 Sponsor: thebigboss.org <http://thebigboss.org>
 
-Package: com.user.xinchuzu-rootless
-Version: 1.0.2
-Architecture: iphoneos-arm64
-Maintainer: Local User
-Filename: debs/taiji-ju_1.0.2_iphoneos-arm64.deb
-Size: 4551120
-MD5sum: d3f912e91e6f024db16692f5c1198a94
-SHA1: e329cd72a3a353ee08900e981ec11bd24f502126
-SHA256: 83380ba3fd5170a38f7c3f5b60f5383c6449fe82b94311df49c8ce830e9e9d11
-Section: Tweaks
-Priority: optional
-Description: 太极-聚无根越狱插件
-Author: Local User
-Name: 太极-聚
-
 Package: com.zhou.ddkiller
 Version: 1.0.0
 Architecture: iphoneos-arm
