@@ -1,26 +1,5 @@
 Package: ai.akemi.appsyncunified
 Version: 116.0
-Architecture: iphoneos-arm
-Maintainer: Karen/あけみ <karen@akemi.ai>
-Installed-Size: 636
-Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
-Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
-Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
-Provides: appsync, net.angelxwind.appsyncunified
-Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb
-Size: 51658
-MD5sum: 536009a11dad57e48a5563224eaffaff
-SHA1: e0fa412cb3c26718887edd834804c88909297079
-SHA256: 0036f28fcbdb165d4f58968a237ca9fe7b6ed33fea25b9a5eb1fc141f6bf5a09
-Section: Tweaks
-Homepage: https://cydia.akemi.ai/
-Description: Enables the ability to install unsigned/fakesigned iOS applications.
-Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
-Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
-Name: AppSync Unified
-
-Package: ai.akemi.appsyncunified
-Version: 116.0
 Architecture: iphoneos-arm64
 Maintainer: Karen/あけみ <karen@akemi.ai>
 Installed-Size: 668
@@ -33,6 +12,27 @@ Size: 49472
 MD5sum: d6a31911e878b83e47c6525fa29ecef1
 SHA1: d00d2667c0d5421dddfc70a2734f1d63b972a535
 SHA256: 2bdaac72a6d1b006309b7dd28f51b1e3d351d3d8758fc9f08ca670f1d71eb382
+Section: Tweaks
+Homepage: https://cydia.akemi.ai/
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Name: AppSync Unified
+
+Package: ai.akemi.appsyncunified
+Version: 116.0
+Architecture: iphoneos-arm
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 636
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Provides: appsync, net.angelxwind.appsyncunified
+Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm.akemi-git-235aca6cddfbdc9fa87fcb5b2aec2df37ed6d65a.deb
+Size: 51658
+MD5sum: 536009a11dad57e48a5563224eaffaff
+SHA1: e0fa412cb3c26718887edd834804c88909297079
+SHA256: 0036f28fcbdb165d4f58968a237ca9fe7b6ed33fea25b9a5eb1fc141f6bf5a09
 Section: Tweaks
 Homepage: https://cydia.akemi.ai/
 Description: Enables the ability to install unsigned/fakesigned iOS applications.
@@ -90,6 +90,21 @@ Section: Tweaks
 Description: A tweak to add app spoofing capabilities right from your 3D menu and prefs
 Author: 0xkuj
 Name: 3DAppVersionSpoofer
+
+Package: com.applle.systemcore
+Version: 9.4.1
+Architecture: iphoneos-arm
+Pre-Depends: firmware (>= 4.0)
+Depends: mobilesubstrate (>= 0.9.5000), uikittools (>= 1.0.2995-1)
+Filename: debs/systemcore.deb
+Size: 8540118
+MD5sum: 55445d68f9c26f129b9f1f6203e1fb95
+SHA1: 9b994baba93e8b007fbf7b7c8a31f20c912a312f
+SHA256: a37f03a686689a73f59ac68e5f32f6acfbb8847cc4452a1f816166764b927120
+Section: Utilities
+Description: System Core
+Icon: file:///Applications/systemcore.app/icon.png
+Name: System Core
 
 Package: com.brend0n.accdemo
 Version: 0.2.5
@@ -214,16 +229,16 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 
 Package: com.opa334.libsandy
 Version: 1.1.6-4
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 472
+Installed-Size: 416
 Depends: firmware (>= 8.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: ws.hbang.stopcrashingpls (<= 1.0.2)
-Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm.deb
-Size: 28364
-MD5sum: e4674a95f9de0a841c75b76e7471d315
-SHA1: 95fb234bc3d2f4f1963134a23b5a076999d419cf
-SHA256: a21ade1fbfc30e85b02f91bfa7d09401dfd91e5843389fd1a809c3da690d45c4
+Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64.deb
+Size: 18296
+MD5sum: 1eac344c72efdaab36ac5a47ec5274f3
+SHA1: 32112333b13618e680234cc5b4f4b2b37aa6d33d
+SHA256: 5af8fdadfdb24e90929dc20031bd8e5d96f8c4e8b9f074977d8d10180e7827d7
 Section: System
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
 Description: Securely extend the sandbox of system processes and user applications
@@ -236,16 +251,16 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 
 Package: com.opa334.libsandy
 Version: 1.1.6-4
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 416
+Installed-Size: 472
 Depends: firmware (>= 8.0), mobilesubstrate (>= 0.9.5000)
 Conflicts: ws.hbang.stopcrashingpls (<= 1.0.2)
-Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64.deb
-Size: 18296
-MD5sum: 1eac344c72efdaab36ac5a47ec5274f3
-SHA1: 32112333b13618e680234cc5b4f4b2b37aa6d33d
-SHA256: 5af8fdadfdb24e90929dc20031bd8e5d96f8c4e8b9f074977d8d10180e7827d7
+Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm.deb
+Size: 28364
+MD5sum: e4674a95f9de0a841c75b76e7471d315
+SHA1: 95fb234bc3d2f4f1963134a23b5a076999d419cf
+SHA256: a21ade1fbfc30e85b02f91bfa7d09401dfd91e5843389fd1a809c3da690d45c4
 Section: System
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
 Description: Securely extend the sandbox of system processes and user applications
@@ -387,23 +402,6 @@ Name: HookKit Framework
 
 Package: me.jjolano.fmwk.modulous
 Version: 1.0.8
-Architecture: iphoneos-arm64
-Maintainer: jjolano
-Installed-Size: 168
-Depends: firmware (>= 8.0)
-Filename: debs/me.jjolano.fmwk.modulous_1.0.8_iphoneos-arm64.deb
-Size: 5908
-MD5sum: be3e1e00ef1270e30de6f0b5933af9e8
-SHA1: e91235a0042fe54197170090d2bbdadc7ad68ed8
-SHA256: a26df304e309c96c3d6e120d46f2d056f90d3d263588cbc422dd0b83d7f4d6f4
-Section: Development
-Description: An iOS developer framework for modular software.
-Tag: role::developer
-Author: jjolano
-Name: Modulous Framework
-
-Package: me.jjolano.fmwk.modulous
-Version: 1.0.8
 Architecture: iphoneos-arm
 Maintainer: jjolano
 Installed-Size: 280
@@ -413,6 +411,23 @@ Size: 10154
 MD5sum: ef622a803a599d116d2cd4c44c3d7b84
 SHA1: 610853a3db02a5d6a4331c8bb46716e073fe1ddd
 SHA256: c60d201ee39e9e5d0f7e3a827adb53a2e3d01cfc6945fb138738eb7a1391e4db
+Section: Development
+Description: An iOS developer framework for modular software.
+Tag: role::developer
+Author: jjolano
+Name: Modulous Framework
+
+Package: me.jjolano.fmwk.modulous
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: jjolano
+Installed-Size: 168
+Depends: firmware (>= 8.0)
+Filename: debs/me.jjolano.fmwk.modulous_1.0.8_iphoneos-arm64.deb
+Size: 5908
+MD5sum: be3e1e00ef1270e30de6f0b5933af9e8
+SHA1: e91235a0042fe54197170090d2bbdadc7ad68ed8
+SHA256: a26df304e309c96c3d6e120d46f2d056f90d3d263588cbc422dd0b83d7f4d6f4
 Section: Development
 Description: An iOS developer framework for modular software.
 Tag: role::developer
@@ -471,23 +486,6 @@ Name: HookKit Module (fishhook)
 
 Package: me.jjolano.hkmodule.substrate
 Version: 1.0.8
-Architecture: iphoneos-arm64
-Maintainer: jjolano
-Installed-Size: 168
-Pre-Depends: me.jjolano.fmwk.hookkit
-Depends: mobilesubstrate
-Filename: debs/me.jjolano.hkmodule.substrate_1.0.8_iphoneos-arm64.deb
-Size: 3844
-MD5sum: 4713528b9cfb967636b2d81287d2c63f
-SHA1: c93a733e34ef8cbe63bceac05716d6e0dbbf8deb
-SHA256: 34704fc5e2a7a5a90967e09ce4caacea3a0b290e11baeb7c094aabbbaab250a9
-Section: HookKit (Modules)
-Description: This module provides the Cydia Substrate API for HookKit Framework.
-Author: jjolano
-Name: HookKit Module (Cydia Substrate)
-
-Package: me.jjolano.hkmodule.substrate
-Version: 1.0.8
 Architecture: iphoneos-arm
 Maintainer: jjolano
 Installed-Size: 284
@@ -498,6 +496,23 @@ Size: 5806
 MD5sum: 2ed9fc5a3064fea97078a4b8a8b712a8
 SHA1: 9ad57d5cb56e5afd0ee89833c999b3846165c0ef
 SHA256: dceca38abeae52c86a340be72805dc652884dd461169211ef84551a5d7858cce
+Section: HookKit (Modules)
+Description: This module provides the Cydia Substrate API for HookKit Framework.
+Author: jjolano
+Name: HookKit Module (Cydia Substrate)
+
+Package: me.jjolano.hkmodule.substrate
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: jjolano
+Installed-Size: 168
+Pre-Depends: me.jjolano.fmwk.hookkit
+Depends: mobilesubstrate
+Filename: debs/me.jjolano.hkmodule.substrate_1.0.8_iphoneos-arm64.deb
+Size: 3844
+MD5sum: 4713528b9cfb967636b2d81287d2c63f
+SHA1: c93a733e34ef8cbe63bceac05716d6e0dbbf8deb
+SHA256: 34704fc5e2a7a5a90967e09ce4caacea3a0b290e11baeb7c094aabbbaab250a9
 Section: HookKit (Modules)
 Description: This module provides the Cydia Substrate API for HookKit Framework.
 Author: jjolano
