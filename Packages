@@ -75,6 +75,24 @@ Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
 Name: AppStore++ 降级神器
 Sponsor: Cydiakk中文源™ <http://apt.cydiakk.com/>
 
+Package: byg.iosios.net.speedster
+Version: 2.2.2
+Architecture: iphoneos-arm64
+Maintainer: 搬运工
+Installed-Size: 428
+Depends: firmware (>=13.0)
+Filename: debs/byg.iosios.net.speedster_2.2.2_iphoneos-arm64.deb
+Size: 60710
+MD5sum: fd1e0f1205190983425422448887dd3b
+SHA1: 93784c9fe4df4b22189b879d3681a3dcf1a9f688
+SHA256: 72a7215cf229a3c978fc8da6d3981bc0d4017aa198eacd58a9908c5801eb876a
+Section: 系统增强
+Description: 加速系统的一些动画效果，为旧手机提速！效果非常的不错！冲冲冲，已汉化，免费插件尽在搬运工源！
+Author: Hoangdus、daodao
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: Speedster系统动画加速
+Sponsor: 搬运工
+
 Package: com.0xkuj.3dappversionspoofer
 Version: 2.1.1
 Architecture: iphoneos-arm
